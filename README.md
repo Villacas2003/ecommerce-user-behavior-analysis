@@ -108,6 +108,7 @@ Análisis de embudos
 📂 Contenido del Repositorio
 
 ecommerce_user_behavior.ipynb   # Notebook con el análisis completo
+
 README.md                       # Documentación del proyecto
 
 ✨ Autor
